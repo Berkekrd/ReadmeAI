@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-paper text-ink;
+}
+
+::selection {
+  @apply bg-accent text-white;
+}
+
+@layer components {
+  .label {
+    @apply font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-muted;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-[3px] px-3 py-2 font-mono text-[11px] font-medium uppercase tracking-[0.1em] transition-colors duration-150 disabled:pointer-events-none disabled:opacity-35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-paper;
+  }
+
+  .btn-primary {
+    @apply btn bg-ink text-paper hover:bg-accent;
+  }
+
+  .btn-line {
+    @apply btn border border-ink/70 text-ink hover:bg-ink hover:text-paper;
+  }
+
+  .btn-text {
+    @apply btn px-2 text-muted hover:text-ink;
+  }
+
+  /* Dotted leader between a label and a value, like a table of contents */
+  .leader {
+    @apply mx-2 flex-1 translate-y-[-4px] border-b border-dotted border-faint;
+  }
+}
+
+/* README rendering: close to GitHub's light theme, since that is where the output ends up */
+.readme {
+  @apply prose max-w-none text-[15px] leading-7 text-[#1f2328]
+    prose-headings:scroll-mt-4 prose-headings:font-semibold prose-headings:text-[#1f2328]
+    prose-h1:mb-4 prose-h1:border-b prose-h1:border-[#d1d9e0] prose-h1:pb-2 prose-h1:text-[2rem]
+    prose-h2:mt-9 prose-h2:border-b prose-h2:border-[#d1d9e0] prose-h2:pb-1.5 prose-h2:text-[1.5rem]
+    prose-h3:text-[1.2rem]
+    prose-p:text-[#1f2328] prose-li:my-1 prose-li:text-[#1f2328] prose-li:marker:text-[#59636e]
+    prose-a:font-normal prose-a:text-[#0969da] prose-a:no-underline hover:prose-a:underline
+    prose-strong:text-[#1f2328]
+    prose-pre:rounded-md prose-pre:bg-[#f6f8fa] prose-pre:text-[13px] prose-pre:text-[#1f2328]
+    prose-hr:my-8 prose-hr:border-[#d1d9e0]
+    prose-blockquote:border-l-[#d1d9e0] prose-blockquote:font-normal prose-blockquote:not-italic prose-blockquote:text-[#59636e]
+    prose-th:border prose-th:border-[#d1d9e0] prose-th:px-3 prose-th:py-1.5
+    prose-td:border prose-td:border-[#d1d9e0] prose-td:px-3 prose-td:py-1.5
+    prose-table:my-6 prose-table:block prose-table:overflow-x-auto;
+}
+
+.readme img {
+  @apply my-0 inline-block max-w-full align-middle;
+}
+.readme p:has(> a > img, > img) {
+  @apply flex flex-wrap items-center gap-1;
+}
+
+.readme :not(pre) > code {
+  @apply rounded-md bg-[#818b981f] px-1.5 py-0.5 font-mono text-[0.85em] font-normal text-[#1f2328] before:content-none after:content-none;
+}
+
+.readme pre code {
+  @apply font-mono;
+}

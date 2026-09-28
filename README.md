@@ -16,7 +16,6 @@ Paste `owner/repo`, pick a language, and watch a four-stage agent pipeline write
 
 - [Why](#why)
 - [Features](#features)
-- [Screenshots](#screenshots)
 - [How the LLM is used](#how-the-llm-is-used)
 - [Quick start](#quick-start)
 - [Configuration](#configuration)
@@ -44,16 +43,6 @@ Asking a chatbot to "write a README for this repo" usually gives you plausible-l
 - **English, German and Turkish** output.
 - **Production basics.** Per-IP rate limiting, a result cache, cancellation that also stops the upstream LLM call, and error messages that never leak internals.
 - **Tested.** Backend and frontend tests run in CI; the LLM agents are replaced with fakes so the tests are fast and deterministic.
-
-## Screenshots
-
-| Writing, with the live run log | Finished README |
-|---|---|
-| ![README streaming in while the run log shows live timings](docs/screenshots/streaming.png) | ![Finished README with result stats](docs/screenshots/result.png) |
-
-**Editing the generated Markdown before copying or downloading it**
-
-![Markdown editor with an edited line and the revert control](docs/screenshots/editing.png)
 
 ## How the LLM is used
 

@@ -60,9 +60,8 @@ Asking a chatbot to "write a README for this repo" usually gives you plausible-l
 ReadmeAI is an **LLM application**: it builds a product around an existing large language model instead of training one.
 
 ```
-GitHub API ─▶ RepoAnalyzer ─▶ ContentPlanner ─▶ Writer ─▶ Refiner ─▶ README.md
-              (plain code)    (LLM, JSON)       (LLM,     (LLM)
-                                                streamed)
+GitHub API ─▶ RepoAnalyzer ─▶ ContentPlanner ─▶ Writer ─────▶ Refiner ─▶ README.md
+              plain code      LLM · JSON        LLM · stream  LLM
 ```
 
 | Stage | LLM? | What it does | Code |

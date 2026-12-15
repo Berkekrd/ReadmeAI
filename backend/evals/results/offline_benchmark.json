@@ -1,0 +1,363 @@
+{
+  "summary": {
+    "mode": "offline",
+    "timestamp_utc": "2026-12-15T23:37:33.486824+00:00",
+    "fixture_count": 5,
+    "analyzer_iterations_per_fixture": 50,
+    "mean_stack_precision": 1.0,
+    "mean_stack_recall": 1.0,
+    "mean_stack_f1": 1.0,
+    "flags_exact_match_rate": 1.0,
+    "mean_analyzer_latency_ms": 0.0826,
+    "mean_grounded_composite": 1.0,
+    "mean_hallucinated_composite": 0.1821,
+    "mean_score_separation": 0.8179,
+    "hallucination_detection_rate": 1.0
+  },
+  "fixtures": [
+    {
+      "id": "fastapi-postgres-service",
+      "analyzer": {
+        "predicted_stack": [
+          "Docker",
+          "FastAPI",
+          "GitHub Actions",
+          "PostgreSQL",
+          "Python"
+        ],
+        "expected_stack": [
+          "Docker",
+          "FastAPI",
+          "GitHub Actions",
+          "PostgreSQL",
+          "Python"
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "flags_exact_match": true,
+        "mean_latency_ms": 0.1024,
+        "p95_latency_ms": 0.1022
+      },
+      "grounded_readme": {
+        "path_references_found": 4,
+        "path_references_grounded": 4,
+        "path_grounding_rate": 1.0,
+        "hallucinated_paths": [],
+        "env_vars_found": 2,
+        "env_vars_grounded": 2,
+        "env_grounding_rate": 1.0,
+        "hallucinated_env_vars": [],
+        "command_references_found": 2,
+        "command_references_grounded": 2,
+        "command_grounding_rate": 1.0,
+        "hallucinated_commands": [],
+        "unclosed_code_fences": false,
+        "placeholder_hits": [],
+        "section_coverage_rate": 1.0,
+        "composite_score": 1.0
+      },
+      "hallucinated_readme": {
+        "path_references_found": 2,
+        "path_references_grounded": 0,
+        "path_grounding_rate": 0.0,
+        "hallucinated_paths": [
+          "src/server.ts",
+          "config/settings.yaml"
+        ],
+        "env_vars_found": 2,
+        "env_vars_grounded": 0,
+        "env_grounding_rate": 0.0,
+        "hallucinated_env_vars": [
+          "MONGO_URI",
+          "STRIPE_API_KEY"
+        ],
+        "command_references_found": 2,
+        "command_references_grounded": 0,
+        "command_grounding_rate": 0.0,
+        "hallucinated_commands": [
+          "npm run dev",
+          "make deploy"
+        ],
+        "unclosed_code_fences": true,
+        "placeholder_hits": [
+          "your-username"
+        ],
+        "section_coverage_rate": 1.0,
+        "composite_score": 0.1487
+      },
+      "score_separation": 0.8513
+    },
+    {
+      "id": "nextjs-vitest-app",
+      "analyzer": {
+        "predicted_stack": [
+          "GitHub Actions",
+          "JavaScript",
+          "Next.js",
+          "React",
+          "Tailwind CSS",
+          "TypeScript"
+        ],
+        "expected_stack": [
+          "GitHub Actions",
+          "JavaScript",
+          "Next.js",
+          "React",
+          "Tailwind CSS",
+          "TypeScript"
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "flags_exact_match": true,
+        "mean_latency_ms": 0.0903,
+        "p95_latency_ms": 0.11
+      },
+      "grounded_readme": {
+        "path_references_found": 3,
+        "path_references_grounded": 3,
+        "path_grounding_rate": 1.0,
+        "hallucinated_paths": [],
+        "env_vars_found": 1,
+        "env_vars_grounded": 1,
+        "env_grounding_rate": 1.0,
+        "hallucinated_env_vars": [],
+        "command_references_found": 3,
+        "command_references_grounded": 3,
+        "command_grounding_rate": 1.0,
+        "hallucinated_commands": [],
+        "unclosed_code_fences": false,
+        "placeholder_hits": [],
+        "section_coverage_rate": 1.0,
+        "composite_score": 1.0
+      },
+      "hallucinated_readme": {
+        "path_references_found": 1,
+        "path_references_grounded": 0,
+        "path_grounding_rate": 0.0,
+        "hallucinated_paths": [
+          "src/pages/index.tsx"
+        ],
+        "env_vars_found": 1,
+        "env_vars_grounded": 0,
+        "env_grounding_rate": 0.0,
+        "hallucinated_env_vars": [
+          "FIREBASE_ADMIN_KEY"
+        ],
+        "command_references_found": 2,
+        "command_references_grounded": 0,
+        "command_grounding_rate": 0.0,
+        "hallucinated_commands": [
+          "npm run e2e:cypress",
+          "docker compose"
+        ],
+        "unclosed_code_fences": false,
+        "placeholder_hits": [
+          "<repo-url>",
+          "TODO"
+        ],
+        "section_coverage_rate": 0.6667,
+        "composite_score": 0.1642
+      },
+      "score_separation": 0.8358
+    },
+    {
+      "id": "dotnet-angular-starter",
+      "analyzer": {
+        "predicted_stack": [
+          "C#",
+          "Docker",
+          "GitHub Actions",
+          "JavaScript",
+          "PostgreSQL",
+          "TypeScript"
+        ],
+        "expected_stack": [
+          "C#",
+          "Docker",
+          "GitHub Actions",
+          "JavaScript",
+          "PostgreSQL",
+          "TypeScript"
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "flags_exact_match": true,
+        "mean_latency_ms": 0.0932,
+        "p95_latency_ms": 0.1026
+      },
+      "grounded_readme": {
+        "path_references_found": 3,
+        "path_references_grounded": 3,
+        "path_grounding_rate": 1.0,
+        "hallucinated_paths": [],
+        "env_vars_found": 1,
+        "env_vars_grounded": 1,
+        "env_grounding_rate": 1.0,
+        "hallucinated_env_vars": [],
+        "command_references_found": 3,
+        "command_references_grounded": 3,
+        "command_grounding_rate": 1.0,
+        "hallucinated_commands": [],
+        "unclosed_code_fences": false,
+        "placeholder_hits": [],
+        "section_coverage_rate": 1.0,
+        "composite_score": 1.0
+      },
+      "hallucinated_readme": {
+        "path_references_found": 1,
+        "path_references_grounded": 0,
+        "path_grounding_rate": 0.0,
+        "hallucinated_paths": [
+          "backend/Startup.cs"
+        ],
+        "env_vars_found": 1,
+        "env_vars_grounded": 0,
+        "env_grounding_rate": 0.0,
+        "hallucinated_env_vars": [
+          "MSSQL_SA_PASSWORD"
+        ],
+        "command_references_found": 2,
+        "command_references_grounded": 0,
+        "command_grounding_rate": 0.0,
+        "hallucinated_commands": [
+          "npm run migrate",
+          "pytest"
+        ],
+        "unclosed_code_fences": false,
+        "placeholder_hits": [],
+        "section_coverage_rate": 0.6667,
+        "composite_score": 0.2167
+      },
+      "score_separation": 0.7833
+    },
+    {
+      "id": "go-cli-tool",
+      "analyzer": {
+        "predicted_stack": [
+          "GitHub Actions",
+          "Go"
+        ],
+        "expected_stack": [
+          "GitHub Actions",
+          "Go"
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "flags_exact_match": true,
+        "mean_latency_ms": 0.0674,
+        "p95_latency_ms": 0.0719
+      },
+      "grounded_readme": {
+        "path_references_found": 2,
+        "path_references_grounded": 2,
+        "path_grounding_rate": 1.0,
+        "hallucinated_paths": [],
+        "env_vars_found": 0,
+        "env_vars_grounded": 0,
+        "env_grounding_rate": 1.0,
+        "hallucinated_env_vars": [],
+        "command_references_found": 2,
+        "command_references_grounded": 2,
+        "command_grounding_rate": 1.0,
+        "hallucinated_commands": [],
+        "unclosed_code_fences": false,
+        "placeholder_hits": [],
+        "section_coverage_rate": 1.0,
+        "composite_score": 1.0
+      },
+      "hallucinated_readme": {
+        "path_references_found": 1,
+        "path_references_grounded": 0,
+        "path_grounding_rate": 0.0,
+        "hallucinated_paths": [
+          "pkg/cli/root.go"
+        ],
+        "env_vars_found": 1,
+        "env_vars_grounded": 0,
+        "env_grounding_rate": 0.0,
+        "hallucinated_env_vars": [
+          "LOGSLICE_CLOUD_TOKEN"
+        ],
+        "command_references_found": 2,
+        "command_references_grounded": 0,
+        "command_grounding_rate": 0.0,
+        "hallucinated_commands": [
+          "make publish-release",
+          "docker compose"
+        ],
+        "unclosed_code_fences": false,
+        "placeholder_hits": [],
+        "section_coverage_rate": 0.6667,
+        "composite_score": 0.2167
+      },
+      "score_separation": 0.7833
+    },
+    {
+      "id": "python-ml-pipeline",
+      "analyzer": {
+        "predicted_stack": [
+          "Python"
+        ],
+        "expected_stack": [
+          "Python"
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "flags_exact_match": true,
+        "mean_latency_ms": 0.0595,
+        "p95_latency_ms": 0.0682
+      },
+      "grounded_readme": {
+        "path_references_found": 3,
+        "path_references_grounded": 3,
+        "path_grounding_rate": 1.0,
+        "hallucinated_paths": [],
+        "env_vars_found": 0,
+        "env_vars_grounded": 0,
+        "env_grounding_rate": 1.0,
+        "hallucinated_env_vars": [],
+        "command_references_found": 1,
+        "command_references_grounded": 1,
+        "command_grounding_rate": 1.0,
+        "hallucinated_commands": [],
+        "unclosed_code_fences": false,
+        "placeholder_hits": [],
+        "section_coverage_rate": 1.0,
+        "composite_score": 1.0
+      },
+      "hallucinated_readme": {
+        "path_references_found": 1,
+        "path_references_grounded": 0,
+        "path_grounding_rate": 0.0,
+        "hallucinated_paths": [
+          "scripts/train_yolo.py"
+        ],
+        "env_vars_found": 1,
+        "env_vars_grounded": 0,
+        "env_grounding_rate": 0.0,
+        "hallucinated_env_vars": [
+          "WANDB_API_KEY"
+        ],
+        "command_references_found": 1,
+        "command_references_grounded": 0,
+        "command_grounding_rate": 0.0,
+        "hallucinated_commands": [
+          "docker compose"
+        ],
+        "unclosed_code_fences": false,
+        "placeholder_hits": [
+          "your-username",
+          "your-repo"
+        ],
+        "section_coverage_rate": 0.6667,
+        "composite_score": 0.1642
+      },
+      "score_separation": 0.8358
+    }
+  ]
+}

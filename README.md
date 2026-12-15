@@ -20,6 +20,7 @@ Paste `owner/repo`, pick a language, and watch a four-stage agent pipeline write
 - [Quick start](#quick-start)
 - [Configuration](#configuration)
 - [Architecture](#architecture)
+- [Evaluation and benchmarks](#evaluation-and-benchmarks)
 - [Development](#development)
 - [Limitations and next steps](#limitations-and-next-steps)
 - [License](#license)
@@ -166,6 +167,19 @@ ReadmeAI/
         ├── hooks/              # generate, cancel, retry (SSE client)
         ├── store/              # Zustand store (+ tests)
         └── utils/              # SSE parser, pipeline state helpers (+ tests)
+```
+
+## Evaluation and benchmarks
+
+ReadmeAI includes a reproducible evaluation suite ([`backend/evals/`](backend/evals/), documented in [`docs/EVALUATION.md`](docs/EVALUATION.md)) that checks whether generated READMEs stay grounded in actual repository files, environment variables, and manifest scripts instead of hallucinating commands or paths.
+
+- **Offline benchmark (runs in CI, zero LLM cost):** Benchmarks `RepoAnalyzerAgent` across 5 multi-stack fixtures (**1.000 mean stack F1**, **100% flag accuracy**, **0.083 ms mean latency**) and validates the grounding/hallucination scorer (**1.000** grounded vs. **0.182** hallucinated composite score, **+0.818** separation; artifact at [`backend/evals/results/offline_benchmark.json`](backend/evals/results/offline_benchmark.json)).
+- **Live LLM comparison (4-stage pipeline vs. single-prompt baseline):** Run directly against any OpenAI-compatible provider (Groq, Gemini, or local Ollama):
+
+```bash
+cd backend
+python -m evals.benchmark --mode offline --output evals/results/offline_benchmark.json
+python -m evals.benchmark --mode live --language en --output evals/results/live_benchmark.json
 ```
 
 ## Development

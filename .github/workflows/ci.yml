@@ -26,6 +26,7 @@ jobs:
       - run: ruff check .
       - run: ruff format --check .
       - run: pytest -q
+      - run: python -m evals.benchmark --mode offline --iterations 10
 
   frontend:
     runs-on: ubuntu-latest
